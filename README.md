@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/devg-in/leetcode/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/devgupta-in/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/devg-in/leetcode/tree/master/0509-fibonacci-number) |
 ## Two Pointers
@@ -72,9 +73,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/devg-in/leetcode/tree/master/0022-generate-parentheses) |
 | [0412-fizz-buzz](https://github.com/devg-in/leetcode/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/devg-in/leetcode/tree/master/0412-fizz-buzz) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/devg-in/leetcode/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/devg-in/leetcode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
